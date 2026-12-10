@@ -1,7 +1,7 @@
 [tools]
 go = "1.26"
 "go:github.com/daixiang0/gci" = "latest"
-"ubi:golangci/golangci-lint" = "2.10"
+golangci-lint = "2.10"
 
 [env]
 CGO_ENABLED=0
